@@ -1,0 +1,36 @@
+{
+  "name": "vmodular",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev:hub": "tsx watch src/index.ts",
+    "dev:ui": "vite",
+    "build:ui": "vite build --outDir dist-ui"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "dependencies": {
+    "@streamerbot/client": "^2.0.2",
+    "@tauri-apps/api": "^2.13.0",
+    "adm-zip": "^0.6.1",
+    "dockview": "^8.10.0",
+    "dockview-core": "^8.10.0",
+    "esbuild": "^0.28.2",
+    "monaco-editor": "^0.58.0",
+    "obs-websocket-js": "^5.0.8",
+    "ws": "^8.23.1"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.0",
+    "@types/adm-zip": "^0.5.8",
+    "@types/node": "^26.6.11",
+    "@types/ws": "^8.18.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^6.4.6"
+  }
+}

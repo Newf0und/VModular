@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:," />
+    <title>StreamerCompanion</title>
+    <style>
+      .dv-default-tab .dv-default-tab-action,
+      .dv-tab .dv-tab-close,
+      .dv-close-button {
+        display: none !important;
+      }
+    </style>
+  </head>
+  <body style="margin:0;background:#1e1e1e;color:#e4e4e7;height:100vh;overflow:hidden;">
+    <div id="app" style="height:100vh;display:flex;flex-direction:column;">
+      <header style="height:38px;padding:0 12px;background:#252526;border-bottom:1px solid #333;display:flex;align-items:center;justify-content:space-between;font-family:system-ui,sans-serif;font-size:13px;">
+        <strong>StreamerCompanion</strong>
+        <label style="display:flex;align-items:center;gap:6px;cursor:pointer;">
+          <input type="checkbox" id="float-toggle" />
+          Allow Floating (On Top)
+        </label>
+      </header>
+      <div id="dock-host" style="flex:1;min-height:0;"></div>
+    </div>
+    <script type="module" src="/src/ui/main.ts"></script>
+  </body>
+</html>

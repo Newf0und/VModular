@@ -1,0 +1,7 @@
+{
+  "id": "hello-test",
+  "name": "Hello Test",
+  "version": "0.1.0",
+  "entry": "index.js",
+  "description": "Local dev test module"
+}
