@@ -1,0 +1,7 @@
+{
+  "id": "tts",
+  "name": "TTS",
+  "version": "0.1.0",
+  "entry": "index.js",
+  "description": "Reads Twitch, YouTube, and Kick chat and stream events from Streamer.bot with abbreviation expansion and speaker block tracking."
+}
